@@ -1,4 +1,4 @@
-[Home](home)  
+[Início](home)  
 
 #### Documentação de requesitos  
 [Introdução](Introdução)  
