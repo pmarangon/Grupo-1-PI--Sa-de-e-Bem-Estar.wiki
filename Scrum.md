@@ -1,3 +1,5 @@
+# Scrum
+
 # Sprints
 
 Realizamos Sprints a cada 15 dias, onde expúnhamos o que havíamos feito nesse meio tempo e eram delegadas novas tarefas para os próximos 15 dias de acordo com as facilidades de cada integrante, visando assim a entrega mais rápida e eficiente possível.
