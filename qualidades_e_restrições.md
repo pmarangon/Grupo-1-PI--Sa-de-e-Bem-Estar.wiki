@@ -5,6 +5,7 @@
 - Qualidade de código e arquitetura é a prioridade no desenvolvimento  
 - Menor pegada de consumo de dados, por conta da renderização pelo servidor(SSR)  
 - Construído sob tecnologias populares, e muito estáveis no mercado  
+- Partes mais sensíveis e centrais do sistema estão cobertas por testes usando PHPUnit  
 
 # Restrições  
 - Maior acoplamento ao framework PHP Laravel  
