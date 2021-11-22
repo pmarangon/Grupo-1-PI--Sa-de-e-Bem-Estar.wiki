@@ -1,9 +1,9 @@
 [Home](home)  
 
 #### Documentação de requesitos  
-[Introdução](introducao)  
-[Objetivos](objetivos)  
-[Escopo e visão geral](escopo_e_visao_geral)  
-[Requisitos](requisitos)  
-[Interface do usuário](interface)  
-[Glossário e bibliografia](glossario_e_bibliografia)  
+[Introdução](Introdução)  
+[Objetivos](Objetivos)  
+[Escopo e visão geral](Escopo_e_Visão_Geral)  
+[Requisitos](Requisitos)  
+[Interface do usuário](Interface)  
+[Glossário e bibliografia](Glossario_e_bibliografia)  
