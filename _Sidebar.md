@@ -1,11 +1,12 @@
 [Início](home)  
 
-#### Documentação de requesitos  
+#### Documentação de Requisitos  
 [Introdução](Introdução)  
 [Objetivos](Objetivos)  
-[Escopo e visão geral](Escopo_e_Visão_Geral)  
-[Requisitos](Requisitos)  
-[Atributos de qualidade e restrições](qualidades_e_restrições)  
-[Interface do usuário](Interface)  
-[O Banco de dados](banco_de_dados)  
-[Glossário e bibliografia](Glossário_e_Bibliografia)  
+[Escopo e visão geral](Escopo e Visão Geral)  
+[Atributos de qualidade e restrições](Qualidades e Restrições)  
+[Requisitos do software](Requisitos Funcionais)
+[Interface do usuário](Requisitos de Interface)  
+[Banco de dados](Banco de Dados)  
+[Metodologia Scrum](Scrum)
+[Glossário e Bibliografia](Glossário e Bibliografia)  
