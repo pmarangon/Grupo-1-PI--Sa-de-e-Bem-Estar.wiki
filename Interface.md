@@ -6,7 +6,7 @@ As telas do sistema também possuem segregação de usuários comuns e administr
 ## Telas  
 
 ### Telas de acesso público  
-São as telas mais periféricas ao sistema, acessíveis por todas as pessoas, mesmo as não cadastradas.  ]
+São as telas mais periféricas ao sistema, acessíveis por todas as pessoas, mesmo as não cadastradas.  
 
 ![Tela Inicial](https://github.com/pmarangon/Grupo-1-PI--Sa-de-e-Bem-Estar/blob/master/Fotos/Telas/tela_inicial.png)  
 ![Tela de cadastro de usuário](https://github.com/pmarangon/Grupo-1-PI--Sa-de-e-Bem-Estar/blob/master/Fotos/Telas/tela_cadastro_usuario.png)  
