@@ -10,9 +10,9 @@
 
 [Atributos de Qualidade e Restrições](Qualidades_e_Restrições)
 
-[Requisitos Funcionais](Requisitos Funcionais)
+[Requisitos Funcionais](Requisitos_Funcionais)
 
-[Interface do Usuário](Requisitos de Interface)
+[Requisitos de Interface](Requisitos_de_Interface)
 
 [Banco de Dados](Banco_de_Dados)
 
