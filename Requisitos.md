@@ -37,6 +37,4 @@ Diagrama de Classes. Descreve como o sistema é construído, suas classes e como
 
  - Fronteira
 
-Nosso site recolhe as informações oferecidas pelo usuário e o oferece um grupo no WhatsApp de acordo com elas, quando o mesmo aceita entrar nesse grupo é redirecionado á plataforma e fica à mercê da mesma.
-
-# Requisitos de Interface
+Nosso site recolhe as informações oferecidas pelo usuário e o oferece um grupo no WhatsApp de acordo com elas, quando o mesmo aceita entrar nesse grupo é redirecionado á plataforma, onde as informações e responsabilidades dos usuários são passadas para a API do WhatsApp.
