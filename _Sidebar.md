@@ -6,15 +6,15 @@
 
 [Objetivos](Objetivos)
 
-[Escopo e visão geral](Escopo e Visão Geral)
+[Escopo e Visão Geral](Escopo e Visão Geral)
 
-[Atributos de qualidade e restrições](Qualidades e Restrições)
+[Atributos de Qualidade e Restrições](Qualidades e Restrições)
 
-[Requisitos do software](Requisitos Funcionais)
+[Requisitos de Software](Requisitos Funcionais)
 
-[Interface do usuário](Requisitos de Interface)
+[Interface do Usuário](Requisitos de Interface)
 
-[Banco de dados](Banco de Dados)
+[Banco de Dados](Banco de Dados)
 
 [Metodologia Scrum](Scrum)
 
