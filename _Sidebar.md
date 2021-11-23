@@ -18,4 +18,4 @@
 
 [Metodologia Scrum](Scrum)
 
-[Glossário e Bibliografia](Glossário e Bibliografia)  
+[Glossário e Bibliografia](Glossário_e_Bibliografia)  
