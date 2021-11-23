@@ -14,7 +14,7 @@ São as telas mais periféricas ao sistema, acessíveis por todas as pessoas, me
 
 ### Telas de acesso restrito  
 São as telas interiores e centrais do sistema, apenas acessíveis por usuários cadastrados e com login feito.  
-OBS: Em azul circuladas os botẽs e funcionalidades acessíveis apenas a usuários administradores.  
+OBS: Em azul estão circulados os botões e funcionalidades acessíveis apenas a usuários administradores.  
 
 ![Tela de listagem de login](https://github.com/pmarangon/Grupo-1-PI--Sa-de-e-Bem-Estar/blob/master/Fotos/Telas/tela_lista_grupos.png)  
 
