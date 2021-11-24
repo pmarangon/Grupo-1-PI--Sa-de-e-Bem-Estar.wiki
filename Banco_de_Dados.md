@@ -3,8 +3,8 @@ O banco de dados do projeto utiliza, por questões de compatibilidade e de veloc
 
 ## Modelagem e tabelas  
 Todo o banco de dados pode ser resumido em três grandes tabelas centrais, que oferecem e suportam as funcionalidades do sistema, com as demais tabelas apresentadas no diagrama sendo criadas por padrão pelo Laravel, mas não impactando diretamente na operação e no desenvolvimento do Sportzap, mas não sendo excluídas por questão de compatibilidade com as futuras versões do framework:  
-- users  
-- grupos  
-- questionario  
+- Users;  
+- Grupos;  
+- Questionário.  
 
 ![Modelagem lógica do banco de dados](https://github.com/pmarangon/Grupo-1-PI--Sa-de-e-Bem-Estar/blob/master/Diagramas/Imagens/Modelagem%20banco%20de%20dados.png)  
