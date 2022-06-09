@@ -1,12 +1,12 @@
 # Escopo 
 
-•	Realização de cadastros através de questionários no sistema Sport Zap;
-•	Pré-cadastro de grupos na plataforma WhatsApp e no sistema Sport Zap;
-•	Através do cadastro inserir essas pessoas em grupos pré-cadastrados no WhatsApp;
-•	Após 10 dias excluir todos os grupos e redirecionar o usuário ao sistema Sport Zap;
-•	Realização de pré-cadastros de novos grupos na plataforma WhatsApp e no sistema Sport Zap;
-•	No sistema Sport Zap os usuários realizarão a confirmação de seu cadastro, atualizando algo se necessário;
-•	Através da confirmação do cadastro inserir essas pessoas em grupos pré-cadastrados no WhatsApp.
+-	Realização de cadastros através de questionários no sistema Sport Zap;
+-	Pré-cadastro de grupos na plataforma WhatsApp e no sistema Sport Zap;
+-	Através do cadastro inserir essas pessoas em grupos pré-cadastrados no WhatsApp;
+-	Após 10 dias excluir todos os grupos e redirecionar o usuário ao sistema Sport Zap;
+-	Realização de pré-cadastros de novos grupos na plataforma WhatsApp e no sistema Sport Zap;
+-	No sistema Sport Zap os usuários realizarão a confirmação de seu cadastro, atualizando algo se necessário;
+-	Através da confirmação do cadastro inserir essas pessoas em grupos pré-cadastrados no WhatsApp.
 
 
 # Visão Geral
